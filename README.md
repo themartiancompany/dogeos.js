@@ -1,226 +1,123 @@
 [comment]: <> (SPDX-License-Identifier: AGPL-3.0)
 
-[comment]: <> (----------------------------------------------------)
-[comment]: <> (Copyright © 2024, 2025, 2026)
-[comment]: <> (            Pellegrino Prevete)
+[comment]: <> (-------------------------------------------------------------)
+[comment]: <> (Copyright © 2022, 2023, 2024, 2025  Pellegrino Prevete)
 [comment]: <> (All rights reserved)
-[comment]: <> (----------------------------------------------------)
+[comment]: <> (-------------------------------------------------------------)
 
 [comment]: <> (This program is free software: you can redistribute)
-[comment]: <> (it and/or modify it under the terms of the)
-[comment]: <> (GNU Affero General Public License as published)
-[comment]: <> (by the Free Software Foundation, either version)
-[comment]: <> (3 of the License.)
+[comment]: <> (it and/or modify it under the terms of the GNU Affero)
+[comment]: <> (General Public License as published by the Free)
+[comment]: <> (Software Foundation, either version 3 of the License.)
 
-[comment]: <> (This program is distributed in the hope that it)
-[comment]: <> (will be useful, but WITHOUT ANY WARRANTY;)
-[comment]: <> (without even the implied warranty of)
-[comment]: <> (MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.)
-[comment]: <> (See the GNU Affero General Public License)
-[comment]: <> (for more details.)
+[comment]: <> (This program is distributed in the hope that it will be useful,)
+[comment]: <> (but WITHOUT ANY WARRANTY; without even the implied warranty of)
+[comment]: <> (MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the)
+[comment]: <> (GNU Affero General Public License for more details.)
 
-[comment]: <> (You should have received a copy of the)
-[comment]: <> (GNU Affero General Public License)
-[comment]: <> (with this program.)
+[comment]: <> (You should have received a copy of the GNU Affero General Public)
+[comment]: <> (License along with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
 <div
    align="center">
   <img
-     src="https://raw.githubusercontent.com/themartiancompany/ur-data/a115cf44cc5e4441a34f46a51ace090809572afd/ur.png"
+     src="https://raw.githubusercontent.com/themartiancompany/dogeos-data/b5e3d9a654d001020a242dcd6d252ca22391a3d7/dogeos.png"
      width="500"
      align="center"
   />
+  <br />
+  <sub>
+    <i>
+      Temporary (?) logo.
+    </i>
+  </sub>
 </div>
 
-# Ur
 
-Decentralized, distributed, permissionless, uncensorable, undeletable,
-unstoppable, User Repository and Application Store.
+# Doge OS
 
-### Overview
+DogeOS is an extension of Life, an OS-like collection of software,
+at times also defined an *application layer* or a *runtime environment*.
 
-The Ur is an integral part of the OS-like software collection known
-as
-[Life](
-  https://github.com/themartiancompany/life-ur),
-and its main extension,
-[DogeOS](
-  https://github.com/themartiancompany/dogeos),
-and part of the Human
-Instrumentality Project (HIP).
+DogeOS components run on a variety of computing platforms:
+blockchain networks, phones, tablets, laptops, workstations.
 
-Formally speaking, the Ur is the set of programs and smart contracts
-you find in this software repository, together with their network
-deployments, whose addresses are found in the `contracts/deployments`
-directory, together with the universal build recipes for the programs
-published on it, which can seamlessly build on the largest array
-of operating system platforms.
+DogeOS components run on a large variety of operating systems.
 
-Many of the Ur desirable properties derive from it being a program
-on permissionless cryptocurrency
-[EVM-compatible](
-  https://ethereum.org/en/developers/docs/evm/)
-blockchain networks and hosting its software build recipes on the
-uncensorable, undeletable,
-[Ethereum Virtual Machine File System](
- https://github.com/themartiancompany/evmfs).
+DogeOS components running on blockchain networks can't
+be taken down, thus making it, same as Life, an unstoppable,
+uncensorable, undeletable OS-like collection of software.
 
-As most other HIP program names, the word Ur word has many meanings,
-and refer to many concepts, including:
-
-- **U**ser **R**epository,
-- **U**niversal **R**ecipe,
-- the Sumerian city state,
-- the adjective **your**,
-- the statements **you're** and **you are**.
-
-Many more meanings, not all of which can be easily expressed
-in public in front of a young audience, are omitted for the sake
-of decency. It is still opinion of Ur developers it is wise to tell
-you in advance, to avoid situations like the one Linus Torvalds has
-created with the Git software.
-
-In particular the Ur deprecates the
-[Aur](
-  https://aur.archlinux.org),
-the Arch Linux User Repository, a theoretically permissionless
-user repository for the Arch Linux distribution plagued instead
-by unsolvable censorship issues deriving from its inherent centralized
-design which the author of the Ur has been a significant contributor
-for more than a decade.
-
-The inception of the Ur has been long and troubled and many times
-the repository and the softwares at the same time it contains
-and it is part of have risked to never see the light.
-
-Before being announced to the public, the Ur has been in the works
-for at least three years and conceptualized way earlier, well before
-its author had learned how to handle the technologies needed to
-write it.
-
-###  How to install
-
-The Ur can be installed in a plethora of ways.
-Most of them use the Makefile provided in
-this repository, so more or less you just have
-to type:
-
-```bash
-$ make
-# make \
-   install
-```
-
-By default the application expects to be run from a
-[FHS /usr tree](
-  https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
-but you can also run it standalone.
-
-Ur's universal build recipe, seamlessly compatible with all
-[pacman](
-  https://man.archlinux.org/man/pacman.8.en)
-environments on virtually all operating systems,
-is available on the Ur itself (so if you got this
-repository intact you should be able to recover it
-from the
-[Ethereum Virtual Machine File System](
+The [Ur](
+  https://github.com/themartiancompany/ur)
+and the [Ethereum Virtual Machine File System (EVMFS)](
   https://github.com/themartiancompany/evmfs)
-at any time).
-HTTP mirrors are made available on
-[The Martian Company's Github](
-  https://github.com/themartiancompany/ur-ur).
+are core components of DogeOS.
 
-That can be built using
-[reallymakepkg](
-  https://github.com/themartiancompany/reallymakepkg)
-and depending on the OS platform even using the standard
-[makepkg](
-  https://man.archlinux.org/man/makepkg.8.en).
+DogeOS runs on many blockchains networks, some of which
+use Dogecoin as their computational power currency.
 
-Missing dependencies will be reported to user at runtime
-so if you're looking for a complete list we strongly
-suggest consulting the universal build recipe.
+DogeOS is made of thousands of distinct softwares,
+of which the core ones are developed and authored by
+[The Martian Company](
+  https://github.com/themartiancompany) and it is
+part of the Human Instrumentality Project (HIP).
+
+As of 2025 DogeOS sources and the Ur application store resources
+are the largest object ever written on any blockchain, with a size
+of over 6 gigabytes recorded through millions of transactions on more
+than an hundred Ethereum-like blockchains.
 
 
-### Usage
+### Build
 
-In this section you find a primer of the most
-common operations.
+A DogeOS system is one whose base packages have been
+built from The Martian Company's recipes on the Ur.
 
-#### Installing and running an application
+### Contribute
 
-```bash
-ur \
-  super-mario-bros
-```
+Code contributions are welcome.
 
-#### Updating the list of the available packages
+In order to be monetarily retributed, whenever
+appliable, contributions are required to respect
+[DogeOS coding style](
+  https://github.com/themartiancompany/dogeos-coding-style).
 
-```bash
-ur-packages \
-  update
-```
+### Name controversy
 
-#### Showing the list of available packages
+Having been working on DogeOS development for more than 4 years,
+and on Life for around a decade, with many people from the
+'Dogelon Mars' community well knowing what the plans were, when
+the so-called 'MyDoge' developers have shown to be working on a
+product with the same name and apparently the same description,
+despite them not having even published one of the
+needed technical tools needed to accomplish what this DogeOS has,
+The Martian Company has futilely tried to contact them on X to
+peacefully and cordially address this controversy, as it is
+customary between civil, polite and good people.
 
-```bash
-ur-packages \
-  list
-```
+Despite The Martian Company's efforts, after months of ignoring
+its contacts requests, 'MyDoge' developers have
+turned over time explicitly hostile, with its lead 'cb_designer'
+and one of his developers even blocking The Martian Company's
+contacts on social networks.
 
-A manually curated published packages
-list is currently kept at this
-[page](
-  https://github.com/orgs/themartiancompany/discussions/3)
-meanwhile that a browser application
-is not made available.
+Considering there is yet another project called DogeOS, focusing
+on yet another matter, supposedly having existed for over 10 years,
+The Martian Company considers 'MyDoge' a bunch of savages and
+thieves without any morals nor dignity and their actions
+something appropriate for the kind of person they want to communicate
+they are.
 
-#### Purchasing an application
-
-```bash
-ur-purchase \
-  -P \                                        # the price
-    0 \                                       # 0 dollars
-  super-mario-bros \                          # the pkgbase 
-  0x6E5163fC4BFc1511Dbe06bB605cc14a3e462332b  # the publisher (me)
-  0                                           # the package revision
-```
-
-#### Sign up as publisher
-
-```bash
-  ur-publishers \
-    register \
-    <your_ethereum_address>
-```
-
-#### Publishing an application
-
-```bash
-pub \
-  -v \
-  very-app-much-store-wow
-```
-
-Countless examples of how to write cross-platform,
-uncensorable build recipes are available on
-[The Martian Company HTTP Github Ur mirror](
-  https://github.com/orgs/themartiancompany/repositories?q=-ur)
-
-### Documentation
-
-Manual entries for the programs making up the Ur
-can be consulted using the `man` utility and are
-automatically installed with the program.
-
-```bash
-man \
-  ur
-```
+Overall, keeping in mind The Martian Company is the author of a
+permissionless application store where multiple developers can publish
+their own version of a certain application, it considers 'MyDoge'
+actions a form of bullying which it hopes it will cause that
+company to lose all credit it had and ultimately dismantle.
 
 
 ### License
 
-The Ur is developed by Pellegrino Prevete and released under the
-terms of the GNU Affero General Public License version 3.
+DogeOS core components are released as free software under
+the terms of the GNU Affero General Public License version 3.

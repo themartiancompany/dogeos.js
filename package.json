@@ -1,8 +1,8 @@
-{ "name": "user-repository",
+{ "name": "dogeos",
   "version":
-    "0.0.1",
+    "0.0.0",
   "description":
-    "Decentralized, distributed, permissionless, uncensorable, undeletable, unstoppable, User Repository and Application Store.",
+    "Decentralized, distributed, permissionless, uncensorable, undeletable, unstoppable, Life operating-system like set of software extension and runtime environment/application layer.",
   "funding": {
     "type":
       "patreon",
@@ -10,7 +10,7 @@
       "https://patreon.com/tallero"
   },
   "man": [
-    "./man/ur.1"
+    "./man/dogeos.1"
   ],
   "files": [
     "AUTHORS.rst",
@@ -18,9 +18,9 @@
     "README.md",
     "dist",
     "lib",
-    "libur",
-    "libur.webpack.config.js",
-    "ur",
+    "libdogeos",
+    "libdogeos.webpack.config.js",
+    "dogeos",
     "fs-worker.webpack.config.js",
     "package.json",
     "serve.json",
@@ -35,16 +35,16 @@
     "openpgp-on-ethereum"
   ],
   "homepage":
-    "https://github.com/themartiancompany/ur",
+    "https://github.com/themartiancompany/dogeos",
   "bugs": {
     "url":
-      "https://github.com/themartiancompany/ur.js/issues"
+      "https://github.com/themartiancompany/dogeos.js/issues"
   },
   "repository": {
     "type":
       "git",
     "url":
-      "git+https://github.com/themartiancompany/ur.js.git"
+      "git+https://github.com/themartiancompany/dogeos.js.git"
   },
   "license":
     "AGPL-3.0-or-later",
@@ -77,8 +77,8 @@
   "dependencies": {
     "crash-js":
       "^0.1.111",
-    "evmfs":
-      "^0.0.6",
+    "ur":
+      "^0.0.1",
     "yargs":
       "18.0.0"
   },
@@ -105,9 +105,9 @@
     "build-bin":
       "npx webpack --mode 'production' --config 'webpack.config.cjs' --stats-error-details && mv 'ur.js' 'dist/ur'",
     "build-fs-worker":
-      "npx webpack --mode 'production' --config 'fs-worker.webpack.config.cjs' --stats-error-details && cp 'fs-worker.js' 'dist/ur' && cp 'fs-worker.js' 'dist/libur'",
+      "npx webpack --mode 'production' --config 'fs-worker.webpack.config.cjs' --stats-error-details && cp 'fs-worker.js' 'dist/dogeos' && cp 'fs-worker.js' 'dist/dogeos'",
     "build-lib":
-      "npx webpack --mode 'production' --config 'libur.webpack.config.cjs' --stats-error-details && mv 'libur.js' 'dist/libur'",
+      "npx webpack --mode 'production' --config 'libdogeos.webpack.config.cjs' --stats-error-details && mv 'libur.js' 'dist/libur'",
     "build":
       "npm run lint && npm run build-fs-worker && npm run build-lib && npm run build-bin",
     "lint":
@@ -115,7 +115,7 @@
     "publish-npm":
       "npm run build && npm publish --access public",
     "start":
-      "npx safely-serve 'dist/ur' --port 3000 --https --no-cache",
+      "npx safely-serve 'dist/dogeos' --port 3000 --https --no-cache",
     "test":
       "echo \"Error: no test specified\" && exit 1"
   }
